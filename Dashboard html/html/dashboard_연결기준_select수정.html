@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>CJ내부통제시스템</title>
+<link rel="stylesheet" type="text/css" href="../css/dashboard.css">
+</head>
+
+<body>
+  <div class="mainWrap">
+    <!-- Header --> 
+    <header>
+      <h1><a href="#"><img src="../images/ci.png" alt=""><span class="title">내부통제시스템</span></a></h1>
+      <div class="topInfo">
+        <ul>
+          <li class="userInfo after">CJ주식회사 재경팀 <span class="fb fc1">홍길동</span>님</li>
+          <li class="userInfo after">최근접속일 : 2021-07-19 11:40:23 [IP : 0:0:0:0:0;0;0;1]</li></ul></div>
+      <div class="topInfo1">
+        <ul>
+          <li class="update none"><a href="#">27:45 <div class="btn_update fr"></div></a></li>
+          <li class="download none"><a href="#">Manual <div class="btn_download fr"></div></a></li>
+          <li><select name="" class="top mt-7" style="width:80px;">
+              <option value="01">KOR</option>
+              <option value="02">ENG</option>
+              <option value="03">CHN</option>
+            </select>
+          </li>
+          <li class="btn_topLink"><a href="#">개별법인</a></li>
+        </ul>
+      </div>  
+    </header>
+    <!--// Header -->
+
+    <!-- Lnb --> 
+      <div class="lnb">
+    
+      <div class="snbContainer">
+        <div class="snb">
+          <ul>        
+            <li>
+              <div class="folder folderOpen" onclick="fnToggle(this);">
+                <span class="folderTitle fb">기준정보관리</span><!-- //1d --> 
+              </div>
+              <ul class="folderNested folderActive">
+                <li>
+                  <div class="folder folderOpen" onclick="fnToggle(this);">
+                    <span class="folderTitle text-ellipsis">시스템관리</span>
+                  </div>
+                  <ul class="folderNested folderActive">
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu01</span><!-- //3d --> 
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu02</span>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="folder" onclick="fnToggle(this);">
+                    <span class="folderTitle text-ellipsis">평가기준 관리</span>
+                  </div>
+                  <ul class="folderNested">
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">Cycle 및 통제활동 관리</span>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">설계평가 체크리스트 관리</span>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">설계평가 근기 관리</span>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">전사통제제도 관리</span>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">전사 통제제도 vs 통제활동 매핑</span>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">통제활동이력조회</span>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="folder folderOpen" onclick="fnToggle(this);">
+                    <span class="folderTitle text-ellipsis">평가주기 관리</span>
+                  </div>
+                  <ul class="folderNested folderActive">
+                    <!-- 3d --> 
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu01</span><!-- //3d --> 
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu02</span>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="folder folderOpen" onclick="fnToggle(this);">
+                    <span class="folderTitle text-ellipsis">부가정보 관리</span>
+                  </div>
+                  <ul class="folderNested folderActive">
+                    <!-- 3d --> 
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu01</span><!-- //3d --> 
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu02</span>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+                        <li>
+              <div class="folder folderOpen" onclick="fnToggle(this);">
+                <span class="folderTitle fb">평가 및 승인</span><!-- //1d --> 
+              </div>
+              <ul class="folderNested folderActive">
+                <li>
+                  <div class="folder folderOpen" onclick="fnToggle(this);">
+                    <span class="folderTitle text-ellipsis">2depth menu01</span>
+                  </div>
+                  <ul class="folderNested folderActive">
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu01</span><!-- //3d --> 
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu02</span>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="folder" onclick="fnToggle(this);">
+                    <span class="folderTitle text-ellipsis">2depth menu02</span>
+                  </div>
+                  <ul class="folderNested">
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu01</span>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu02</span>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="folder folderOpen" onclick="fnToggle(this);">
+                    <span class="folderTitle text-ellipsis">2depth menu03</span>
+                  </div>
+                  <ul class="folderNested folderActive">
+                    <!-- 3d --> 
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu01</span><!-- //3d --> 
+                      </div>
+                    </li>
+                    <li>
+                      <div class="leaf">
+                        <span class="leafTitle">3depth menu02</span>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              <div class="folder" onclick="fnToggle(this);">
+                <span class="folderTitle fb">평가현황</span>
+              </div>
+              <ul class="folderNested">
+                <li>
+                  <div class="leaf">
+                    <span class="leafTitle"></span>
+                  </div>
+                </li>
+                <li>
+                  <div class="leaf">
+                    <span class="leafTitle"></span>
+                  </div>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <div class="folder" onclick="fnToggle(this);">
+                <span class="folderTitle fb">경영자인증</span>
+              </div>
+              <ul class="folderNested">
+                <li>
+                  <div class="leaf">
+                    <span class="leafTitle"></span>
+                  </div>
+                </li>
+                <li>
+                  <div class="leaf">
+                    <span class="leafTitle"></span>
+                  </div>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <div class="folder" onclick="fnToggle(this);">
+                <span class="folderTitle fb">표준업무관리</span>
+              </div>
+              <ul class="folderNested">
+                <li>
+                  <div class="leaf">
+                    <span class="leafTitle"></span>
+                  </div>
+                </li>
+                <li>
+                  <div class="leaf">
+                    <span class="leafTitle"></span>
+                  </div>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <div class="folder" onclick="fnToggle(this);">
+                <span class="folderTitle fb">연결내부통계</span>
+              </div>
+              <ul class="folderNested">
+                <li>
+                  <div class="leaf">
+                    <span class="leafTitle"></span>
+                  </div>
+                </li>
+                <li>
+                  <div class="leaf">
+                    <span class="leafTitle"></span>
+                  </div>
+                </li>
+              </ul>
+            </li>
+          </ul>
+          
+        </div>
+      </div>
+      <div class="btn_lnbClose"><a href="#"><img src="../images/btn_lnbClose.png" alt=""></a></div>
+    </div>
+      <!-- //Lnb -->
+      <!-- Coontent -->
+      <div class="content">
+        <div class="portletBox7">
+          <div class="custom-select fl" style="width:180px;">
+            <select>
+              <option value="0">CJ제일제당연결</option>
+              <option value="1">CJ제일제당연결1</option>
+              <option value="2">CJ제일제당연결2</option>
+              <option value="3">CJ제일제당연결3</option>
+            </select>
+          </div>
+          <div class="fr">
+            <select name="" class="top" style="width:160px;">
+              <option value="0">2021년 1차 운영평가</option>
+              <option value="1">2021년 2차 운영평가</option>
+              <option value="2">2021년 3차 운영평가</option>
+            </select>
+          </div>
+          <div class=" portletTitle3">전체 진행률</div>
+          <div class=""><img src="../images/chart05.png" alt=""></div>
+          
+          
+        </div>
+        <div class="portletBox8">
+          <div class="portletTitle">Progress
+            <div class="infoBox" style="width:520px;">
+              <span class="portletTxt1 pr15">STATUS</span><span class="portletTxt3 pr10">평가진행중</span>
+              <span class="pr10 pt2"><img src="../images/img_bar1.png" alt=""></span>
+              <span class="portletTxt1 pr15">DUE DATE</span><span class="portletTxt4">2021.07.01</span>
+              <a href="#"><span class="btn_detail">Details</span></a>
+            </div>
+            <!-- 법인별 진행상태 -->
+            <div class="tbl_progress  mt15 chartArea02">
+              <table cellspacing="0" width="520">
+                <colgroup>
+                <col style="width:19%" />
+                <col style="width:16%" />
+                <col style="width:16%" />
+                <col style="width:16%" />
+                <col style="width:16%" />
+                <col style="width:17%" />
+                </colgroup>
+                <thead>
+                <tr>
+                  <th scope="col"></th>
+                  <th scope="col">평가준비</th>
+                  <th scope="col">설계평가</th>
+                  <th scope="col">운영평가</th>
+                  <th scope="col">경영인증</th>
+                  <th scope="col">평가완료</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                  <th>테스트법인1</th>
+                  <td colspan="5"><img src="../images/img_status01.png" alt=""></td>
+                </tr>
+                 <tr>
+                  <th>테스트법인2</th>
+                  <td colspan="5"><img src="../images/img_status02.png" alt=""></td>
+                </tr>
+                 <tr>
+                  <th>테스트법인3</th>
+                  <td colspan="5"><img src="../images/img_status03.png" alt=""></td>
+                </tr>
+                <tr>
+                  <th>테스트법인4</th>
+                  <td colspan="5"><img src="../images/img_status04.png" alt=""></td>
+                </tr>
+                <tr>
+                  <th>테스트법인5</th>
+                  <td colspan="5"><img src="../images/img_status05.png" alt=""></td>
+                </tr>
+                </tbody>
+              </table>
+            </div>
+            <!-- //법인별 진행상태 -->
+          </div>
+        </div>
+        <div class="portletBox3">
+          <div class="portletTitle1">나의 평가</div>
+          <div class="tabmenu">
+            <ul>
+              <li id="tab1" class="btnCon"> <input type="radio" checked name="tabmenu" id="tabmenu1">
+                <label for="tabmenu1">미평가</label>
+                <div class="tabCon" >
+                  <!-- 미평가 건수 -->
+                  <div class="tbl_port">
+                    <table cellspacing="0" width="488">
+                      <colgroup>
+                      <col width="25%" />
+                      <col width="25%" />
+                      <col width="25%" />
+                      <col width="25%" />
+                      </colgroup>
+                      <thead>
+                        <tr>
+                          <th>전사설계</th>
+                          <th>업무설계</th>
+                          <th>전사운영</th>
+                          <th>업무운영</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>1</td>
+                          <td class="pick">11</td>
+                          <td>54</td>
+                          <td>23</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <!-- //미평가 건수-->
+                  <div class="tbl_cont">
+                    <div class="fb fc2">업무설계(11)</div>
+                    <ul>
+                      <li>계약체결에 대한 승인</li>
+                      <li>계약변경에 대한 승인</li>
+                      <li>등록된 거래처의 정보변경 승인</li>
+                      <li>접수된 주문의 정확한 기록</li>
+                    </ul>
+
+                  </div>
+                </div>
+              </li>
+              <li id="tab2" class="btnCon"><input type="radio" name="tabmenu" id="tabmenu2">
+                <label for="tabmenu2">대처방안</label>
+                <div class="tabCon" >
+                  <!-- 대처방안 -->                    
+                </div>                
+              </li>    
+              <li id="tab3" class="btnCon"><input type="radio" name="tabmenu" id="tabmenu3">
+                <label for="tabmenu3">평가완료</label>
+                <div class="tabCon" >
+                  <!-- 평가완료 -->
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        
+
+        <div class="portletBox9">
+          <div class="portletTitle1"> 법인진행률</div>
+          <div class="chartArea01"><img src="../images/chart06.png" alt=""></div>
+        </div>
+        <div class="portletBox10">
+          <div class="portletTitle1">통제활동 평가현황</div>
+          <div class="chartArea03"><img src="../images/chart07.png" alt=""></div>
+        </div>
+        <div class="portletBox6">
+          <div class="portletTitle1">나의 승인</div>
+          <div class="tabmenu">
+            <ul>
+              <li id="tab1" class="btnCon"> <input type="radio" checked name="tabmenu_approval" id="tabmenu4">
+                <label for="tabmenu4">승인대기</label>
+                <div class="tabCon" >
+                  <!-- 미평가 건수 -->
+                  <div class="tbl_port">
+                    <table cellspacing="0" width="488">
+                      <colgroup>
+                      <col width="25%" />
+                      <col width="25%" />
+                      <col width="25%" />
+                      <col width="25%" />
+                      </colgroup>
+                      <thead>
+                        <tr>
+                          <th>전사설계</th>
+                          <th>업무설계</th>
+                          <th>전사운영</th>
+                          <th>업무운영</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>1</td>
+                          <td class="pick">11</td>
+                          <td>54</td>
+                          <td>23</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <!-- //미평가 건수-->
+                  <div class="tbl_cont">
+                    <div class="fb fc2">업무설계(11)</div>
+                    <ul>
+                      <li>계약체결에 대한 승인</li>
+                      <li>계약변경에 대한 승인</li>
+                      <li>등록된 거래처의 정보변경 승인</li>
+                      <li>접수된 주문의 정확한 기록</li>
+                    </ul>
+
+                  </div>
+                </div>
+              </li>
+              <li id="tab2" class="btnCon"><input type="radio" name="tabmenu_approval" id="tabmenu5">
+                <label for="tabmenu5">승인완료</label>
+                <div class="tabCon" >
+                  <!-- 대처방안 -->                    
+                </div>                
+              </li>    
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- //Coontent -->
+
+      <!-- Footer --> 
+      <div class="footer"><img src="../images/ci_footer.png" alt=""></a><span class="copy">@ 2021 CJ OliveNetworks All Right Reserved.</span></div>
+      <!-- //Footer --> 
+  </div>
+  <script>
+var x, i, j, l, ll, selElmnt, a, b, c;
+/*look for any elements with the class "custom-select":*/
+x = document.getElementsByClassName("custom-select");
+l = x.length;
+for (i = 0; i < l; i++) {
+  selElmnt = x[i].getElementsByTagName("select")[0];
+  ll = selElmnt.length;
+  /*for each element, create a new DIV that will act as the selected item:*/
+  a = document.createElement("DIV");
+  a.setAttribute("class", "select-selected");
+  a.innerHTML = selElmnt.options[selElmnt.selectedIndex].innerHTML;
+  x[i].appendChild(a);
+  /*for each element, create a new DIV that will contain the option list:*/
+  b = document.createElement("DIV");
+  b.setAttribute("class", "select-items select-hide");
+  for (j = 1; j < ll; j++) {
+    /*for each option in the original select element,
+    create a new DIV that will act as an option item:*/
+    c = document.createElement("DIV");
+    c.innerHTML = selElmnt.options[j].innerHTML;
+    c.addEventListener("click", function(e) {
+        /*when an item is clicked, update the original select box,
+        and the selected item:*/
+        var y, i, k, s, h, sl, yl;
+        s = this.parentNode.parentNode.getElementsByTagName("select")[0];
+        sl = s.length;
+        h = this.parentNode.previousSibling;
+        for (i = 0; i < sl; i++) {
+          if (s.options[i].innerHTML == this.innerHTML) {
+            s.selectedIndex = i;
+            h.innerHTML = this.innerHTML;
+            y = this.parentNode.getElementsByClassName("same-as-selected");
+            yl = y.length;
+            for (k = 0; k < yl; k++) {
+              y[k].removeAttribute("class");
+            }
+            this.setAttribute("class", "same-as-selected");
+            break;
+          }
+        }
+        h.click();
+    });
+    b.appendChild(c);
+  }
+  x[i].appendChild(b);
+  a.addEventListener("click", function(e) {
+      /*when the select box is clicked, close any other select boxes,
+      and open/close the current select box:*/
+      e.stopPropagation();
+      closeAllSelect(this);
+      this.nextSibling.classList.toggle("select-hide");
+      this.classList.toggle("select-arrow-active");
+    });
+}
+function closeAllSelect(elmnt) {
+  /*a function that will close all select boxes in the document,
+  except the current select box:*/
+  var x, y, i, xl, yl, arrNo = [];
+  x = document.getElementsByClassName("select-items");
+  y = document.getElementsByClassName("select-selected");
+  xl = x.length;
+  yl = y.length;
+  for (i = 0; i < yl; i++) {
+    if (elmnt == y[i]) {
+      arrNo.push(i)
+    } else {
+      y[i].classList.remove("select-arrow-active");
+    }
+  }
+  for (i = 0; i < xl; i++) {
+    if (arrNo.indexOf(i)) {
+      x[i].classList.add("select-hide");
+    }
+  }
+}
+/*if the user clicks anywhere outside the select box,
+then close all select boxes:*/
+document.addEventListener("click", closeAllSelect);
+</script>
+
+</body>
+</html>
